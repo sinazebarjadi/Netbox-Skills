@@ -27,6 +27,11 @@ Bilingual (English/Persian) task-oriented skills for Brain Bot (NanoCortex) to q
 | Device Neighbors | [SKILL.md](netbox-device-neighbors/SKILL.md) | [SKILL.fa.md](netbox-device-neighbors/SKILL.fa.md) | Directly connected devices |
 | Find Free IPs | [SKILL.md](netbox-find-free-ips/SKILL.md) | [SKILL.fa.md](netbox-find-free-ips/SKILL.fa.md) | Quick free IP finder |
 | Device By Role | [SKILL.md](netbox-device-by-role/SKILL.md) | [SKILL.fa.md](netbox-device-by-role/SKILL.fa.md) | Devices filtered by role |
+| Device Full Guide | [SKILL.md](netbox-device-full-guide/SKILL.md) | — | Composite vs lightweight tool choice |
+| Duplicate Name Resolution | [SKILL.md](netbox-duplicate-name-resolution/SKILL.md) | — | Disambiguate same-named devices across sites |
+| Bulk Report | [SKILL.md](netbox-bulk-report/SKILL.md) | — | Aggregate query output template and truncation |
+| Error Handling | [SKILL.md](netbox-error-handling/SKILL.md) | — | Consistent error/refusal vocabulary |
+| Role Slug Reference | [SKILL.md](netbox-role-slug-reference/SKILL.md) | — | Valid device role slugs |
 
 ## Usage
 
